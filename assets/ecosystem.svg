@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" role="img" aria-label="Zorynto Kiten エコシステム構成図">
+  <rect x="0.5" y="0.5" width="959" height="327" rx="18" fill="#FBF9F7" stroke="#D8D1CC" stroke-width="1"/>
+  <text x="40" y="34" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#4A403D">ARCHITECTURE · ZERO DATA RETENTION</text>
+  <text x="40" y="58" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="19" font-weight="800" fill="#1D1918">いつもの業務ツールから、Kiten API を安全に呼び出す</text>
+  <g>
+      <rect x="40" y="74" width="252" height="31" rx="8" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
+      <text x="54" y="94" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">Excel アドイン</text>
+      <text x="278" y="94" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#4A403D">kiten-excel</text>
+      <line x1="292" y1="89.5" x2="352" y2="184" stroke="#B8AEA9" stroke-width="1"/>
+    </g>
+  <g>
+      <rect x="40" y="112" width="252" height="31" rx="8" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
+      <text x="54" y="132" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">Google スプレッドシート</text>
+      <text x="278" y="132" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#4A403D">kiten-google-sheets</text>
+      <line x1="292" y1="127.5" x2="352" y2="184" stroke="#B8AEA9" stroke-width="1"/>
+    </g>
+  <g>
+      <rect x="40" y="150" width="252" height="31" rx="8" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
+      <text x="54" y="170" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">kintone プラグイン</text>
+      <text x="278" y="170" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#4A403D">kiten-kintone</text>
+      <line x1="292" y1="165.5" x2="352" y2="184" stroke="#B8AEA9" stroke-width="1"/>
+    </g>
+  <g>
+      <rect x="40" y="188" width="252" height="31" rx="8" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
+      <text x="54" y="208" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">フォーム連携ウィジェット</text>
+      <text x="278" y="208" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#4A403D">kiten-widget</text>
+      <line x1="292" y1="203.5" x2="352" y2="184" stroke="#B8AEA9" stroke-width="1"/>
+    </g>
+  <g>
+      <rect x="40" y="226" width="252" height="31" rx="8" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
+      <text x="54" y="246" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">Shopify アプリ</text>
+      <text x="278" y="246" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#4A403D">kiten-shopify</text>
+      <line x1="292" y1="241.5" x2="352" y2="184" stroke="#B8AEA9" stroke-width="1"/>
+    </g>
+  <g>
+      <rect x="40" y="264" width="252" height="31" rx="8" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
+      <text x="54" y="284" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">TypeScript クライアント</text>
+      <text x="278" y="284" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#4A403D">kiten-client</text>
+      <line x1="292" y1="279.5" x2="352" y2="184" stroke="#B8AEA9" stroke-width="1"/>
+    </g>
+  <!-- Center Kiten Engine -->
+  <rect x="352" y="108" width="248" height="152" rx="16" fill="#1D1918"/>
+  <g transform="translate(372 126) scale(0.55)">
+    <path d="M2.94 17.2L35.91 2.94L51.06 20.76L42.15 49.28L7.4 33.24Z" fill="none" stroke="#FBF9F7" stroke-width="5.88" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="30.92" cy="24.5" r="9.49" fill="#C35C55"/>
+  </g>
+  <text x="412" y="148" font-family="'Archivo','Inter','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="900" fill="#FBF9F7">Kiten API</text>
+  <text x="372" y="176" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#B8AEA9">POST https://api.zorynto.com</text>
+  <line x1="372" y1="190" x2="580" y2="190" stroke="#4A403D" stroke-width="1"/>
+  <text x="372" y="211" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" fill="#FBF9F7">· 住所テキストは非保存</text>
+  <text x="372" y="231" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" fill="#FBF9F7">· 同一住所は重複排除で1回送信</text>
+  <text x="372" y="251" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" fill="#B8AEA9">· HTTPS 通信・レート制限対応</text>
+  <g>
+      <line x1="600" y1="184" x2="652" y2="105" stroke="#B8AEA9" stroke-width="1"/>
+      <rect x="652" y="84" width="268" height="42" rx="10" fill="#FBF9F7" stroke="#D8D1CC" stroke-width="1"/>
+      <circle cx="668" cy="100" r="3" fill="#1D1918"/>
+      <text x="679" y="103" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12.5" font-weight="800" fill="#1D1918">正規化住所・要素分解</text>
+      <text x="668" y="118" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11" fill="#4A403D">表記ゆれ・旧市町村名・建物/部屋</text>
+    </g>
+  <g>
+      <line x1="600" y1="184" x2="652" y2="157" stroke="#B8AEA9" stroke-width="1"/>
+      <rect x="652" y="136" width="268" height="42" rx="10" fill="#FBF9F7" stroke="#D8D1CC" stroke-width="1"/>
+      <circle cx="668" cy="152" r="3" fill="#8F3A35"/>
+      <text x="679" y="155" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12.5" font-weight="800" fill="#1D1918">検証レベル L1–L5</text>
+      <text x="668" y="170" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11" fill="#4A403D">自動判定と要確認フラグ</text>
+    </g>
+  <g>
+      <line x1="600" y1="184" x2="652" y2="209" stroke="#B8AEA9" stroke-width="1"/>
+      <rect x="652" y="188" width="268" height="42" rx="10" fill="#FBF9F7" stroke="#D8D1CC" stroke-width="1"/>
+      <circle cx="668" cy="204" r="3" fill="#1D1918"/>
+      <text x="679" y="207" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12.5" font-weight="800" fill="#1D1918">緯度・経度・精度</text>
+      <text x="668" y="222" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11" fill="#4A403D">未確定時は空欄（0,0 は出力しない）</text>
+    </g>
+  <g>
+      <line x1="600" y1="184" x2="652" y2="261" stroke="#B8AEA9" stroke-width="1"/>
+      <rect x="652" y="240" width="268" height="42" rx="10" fill="#FBF9F7" stroke="#D8D1CC" stroke-width="1"/>
+      <circle cx="668" cy="256" r="3" fill="#1D1918"/>
+      <text x="679" y="259" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12.5" font-weight="800" fill="#1D1918">2種類の指紋</text>
+      <text x="668" y="274" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11" fill="#4A403D">住所の指紋（戸別）/ 地番の指紋（棟）</text>
+    </g>
+</svg>
