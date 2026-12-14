@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="212" viewBox="0 0 960 212" role="img" aria-label="日本の住所を、点にする。">
   <rect x="0.5" y="0.5" width="959" height="211" rx="18" fill="#FBF9F7" stroke="#D8D1CC" stroke-width="1"/>
-  <!-- Subtle architectural grid accent on the right -->
   <g opacity="0.22" stroke="#B8AEA9" stroke-width="1">
     <line x1="760" y1="24" x2="760" y2="188"/>
     <line x1="840" y1="24" x2="840" y2="188"/>
@@ -8,14 +7,10 @@
     <line x1="720" y1="64" x2="936" y2="64"/>
     <line x1="720" y1="128" x2="936" y2="128"/>
   </g>
-  <!-- Decorative Jiban watermark on right -->
-  <g opacity="0.92">
-    <g transform="translate(812 66) scale(1.55)">
+  <g opacity="0.92" transform="translate(812 66) scale(1.55)">
     <path d="M2.94 17.2L35.91 2.94L51.06 20.76L42.15 49.28L7.4 33.24Z" fill="none" stroke="#1D1918" stroke-width="5.88" stroke-linejoin="round" stroke-linecap="round"/>
     <circle cx="30.92" cy="24.5" r="9.49" fill="#8F3A35"/>
   </g>
-  </g>
-  <!-- Top brand row -->
   <g transform="translate(40 28) scale(0.44)">
     <path d="M2.94 17.2L35.91 2.94L51.06 20.76L42.15 49.28L7.4 33.24Z" fill="none" stroke="#1D1918" stroke-width="5.88" stroke-linejoin="round" stroke-linecap="round"/>
     <circle cx="30.92" cy="24.5" r="9.49" fill="#8F3A35"/>
@@ -23,28 +18,10 @@
   <text x="72" y="47" font-family="'Archivo','Inter','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="900" letter-spacing="-0.03em" fill="#1D1918">Zorynto</text>
   <line x1="150" y1="32" x2="150" y2="50" stroke="#D8D1CC" stroke-width="1"/>
   <text x="164" y="46" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="500" fill="#4A403D">github.com/zorynto</text>
-  <!-- Main Japanese heading -->
   <text x="40" y="96" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="28" font-weight="900" letter-spacing="-0.02em" fill="#1D1918">日本の住所を、点にする。</text>
-  <text x="40" y="128" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="14" font-weight="500" fill="#4A403D">表記ゆれ・旧市町村名・建物名まで分解・検証・座標化する日本語住所エンジン「Kiten」と公式アドオン群。</text>
-  <!-- Pills -->
-  <g>
-      <rect x="40" y="152" width="117" height="28" rx="14" fill="#1D1918" stroke="#1D1918" stroke-width="1"/>
-      
-      <text x="54" y="170.5" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#FBF9F7">Kiten API v1</text>
-    </g>
-  <g>
-      <rect x="167" y="152" width="179" height="28" rx="14" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
-      <circle cx="181" cy="166" r="3.5" fill="#8F3A35"/>
-      <text x="191" y="170.5" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">Zero Data Retention</text>
-    </g>
-  <g>
-      <rect x="356" y="152" width="143" height="28" rx="14" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
-      
-      <text x="370" y="170.5" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">MIT オープンソース</text>
-    </g>
-  <g>
-      <rect x="509" y="152" width="138" height="28" rx="14" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
-      
-      <text x="523" y="170.5" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">月1,000件まで無料</text>
-    </g>
+  <text x="40" y="128" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="14" font-weight="500" fill="#4A403D">表記ゆれ・旧市町村名・建物名まで分解・検証・座標化する「Kiten」の公式 SDK・アドオン群。</text>
+  <g><rect x="40" y="152" width="117" height="28" rx="14" fill="#1D1918" stroke="#1D1918" stroke-width="1"/><text x="54" y="170.5" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#FBF9F7">Kiten API v1</text></g>
+  <g><rect x="167" y="152" width="209" height="28" rx="14" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/><circle cx="181" cy="166" r="3.5" fill="#8F3A35"/><text x="191" y="170.5" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">住所テキストはディスク非保存</text></g>
+  <g><rect x="386" y="152" width="173" height="28" rx="14" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/><text x="400" y="170.5" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">SDK・アドオン MIT 公開</text></g>
+  <g><rect x="569" y="152" width="138" height="28" rx="14" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/><text x="583" y="170.5" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" font-weight="700" fill="#1D1918">月1,000件まで無料</text></g>
 </svg>
